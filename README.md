@@ -1,6 +1,6 @@
 ### 👋 About Me:
 
-I'm a developer passionate about building practical apps — from machine learning projects to inventory and admin systems — while continuously learning new tech along the way.
+I'm a fullstack developer passionate about building practical applications that solve real problems from machine learning-powered mobile apps to inventory and admin systems. I enjoy working across both frontend and backend, and I'm always excited to learn new technologies that help me grow as a developer.
 
 ### 💻 Technical Skills:
 
